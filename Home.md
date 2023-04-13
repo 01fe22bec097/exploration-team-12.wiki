@@ -1,5 +1,3 @@
-### SUBJECTS IN SEM 2
-
 
 ###  KLE TECH LOGO
 
